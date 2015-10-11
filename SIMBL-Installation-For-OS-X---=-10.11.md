@@ -1,4 +1,4 @@
-From https://github.com/norio-nomura/EasySIMBL/issues/26#issuecomment-117028426
+Excerpted from https://github.com/norio-nomura/EasySIMBL/issues/26#issuecomment-117028426
 
 > 1. Disable SIP: enter Recovery OS, run `csrutil disable` and reboot.
 > 2. Run following on terminal for installing SIMBL-0.9.9 at `/System/Library/ScriptingAdditions/`
