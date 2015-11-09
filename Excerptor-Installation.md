@@ -1,6 +1,6 @@
 1. Install [SIMBL](http://www.culater.net/software/SIMBL/SIMBL.php).
 
-    NOTE: For OS X >= 10.11, see [SIMBL Installation for OS X 10.11](https://github.com/guoc/excerptor/wiki/SIMBL-Installation-for-OS-X-10.11) for the required extra steps.
+    NOTE: For OS X >= 10.11, extra steps are required, see [SIMBL Installation for OS X 10.11](https://github.com/guoc/excerptor/wiki/SIMBL-Installation-for-OS-X-10.11).
 
 2. Download [excerptor.zip](https://github.com/guoc/excerptor/releases) and unzip it.
 
