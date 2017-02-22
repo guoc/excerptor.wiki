@@ -16,3 +16,11 @@ excerptor://{FilePathOrDEVONthinkUUID}:{ExcerptText}:[p{PageNumber}_{ExcerptText
 * {PageNumber} is the one-based index number for the current page.
 
 * {ExcerptTextLocation} and {ExcerptTextLength} represent the range of the excerpt text within all text of the current page. The details depends on system framework PDFKit.
+
+---
+
+Changes since Excerptor 1.2 (backward compatibility)
+
+  - "/" in {FilePathOrDEVONthinkUUID} will not be percent-encoded
+
+  - Spaces in {ExcerptText} will be replaced by "+"
